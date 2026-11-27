@@ -5,7 +5,7 @@ author: Hexo
 language: en
 timezone: UTC
 
-url: https://hexo.io
+url: http://gs.xwx.me
 root: /
 permalink: news/:year/:month/:day/:title/
 archive_dir: news
