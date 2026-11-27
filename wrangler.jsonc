@@ -1,9 +1,5 @@
 {
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "my-spa",
-  "main": "src/index.js",
-  "upload_source_maps": true,
-  // Set this to today's date
+  "name": "hexo",
   "compatibility_date": "2026-11-27",
   "assets": { "directory": "./public" }
 }
